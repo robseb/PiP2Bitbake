@@ -122,6 +122,11 @@ if __name__ == '__main__':
             print('ERROR: Insert the regular Python pip name not a URL (e.g. "django")')
             sys.exit()
 
+    print('Enter the Python package version you want to use.  (Leave blank for latest version.)')
+    PackageVersion = input('Package Version: ').strip()
+    if PackageVersion:
+        Pipurl = f"{PipName}=={PackageVersion}"
+
     selectedPythonVersion = 0
     print("Choose the requiered Python Version:")
     print("  Python 1-2: 1,2 ")
